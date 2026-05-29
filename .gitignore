@@ -1,0 +1,16 @@
+*˜
+*.pyc
+.svn
+.DS_Store
+.venv
+.DS_Store?
+._*
+*.un~
+settings.py
+.Spotlight-V100
+.Trashes
+.settings/*
+*__pycache__*
+.env
+__pycache__/
+cleanup_docker.sh
